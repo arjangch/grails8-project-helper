@@ -32,16 +32,52 @@ dataSource:
 
 environments:
     development:
+        logging.level.com.arjang: INFO
+        spring.h2.console.enabled: true
+        myEnvironmentVariables: 'This is Dev variable'
+        tomcatDirectoryPath: '/tmp/grails-sample/'
+        testMode: true
+        fileAge: 30
+        server:
+            port: 8081
+            servlet:
+                context-path: '/example1'
         dataSource:
             dbCreate: create-drop
+            username: 'adminExample1'
+            password: 'adminExample1'
+            url: jdbc:h2:mem:devDb;LOCK_TIMEOUT=10000;DB_CLOSE_ON_EXIT=FALSE
+    Staging:
+        logging.level.com.arjang: DEBUG
+        myEnvironmentVariables: 'This is Staging variable'
+        tomcatDirectoryPath: '/opt/stage_tomcat/'
+        testMode: true
+        fileAge: 30
+        dataSource:
+            dbCreate: create-drop
+            username: 'adminExample1'
+            password: 'adminExample1'
             url: jdbc:h2:mem:devDb;LOCK_TIMEOUT=10000;DB_CLOSE_ON_EXIT=FALSE
     test:
+        myEnvironmentVariables: 'This is Test variable'
+        tomcatDirectoryPath: '/opt/stage_tomcat/'
+        testMode: true
+        fileAge: 30
         dataSource:
-            dbCreate: update
+            dbCreate: create-drop
+            username: 'adminExample1'
+            password: 'adminExample1'
             url: jdbc:h2:mem:testDb;LOCK_TIMEOUT=10000;DB_CLOSE_ON_EXIT=FALSE
     production:
+        logging.level.com.arjang: ERROR
+        myEnvironmentVariables: 'This is Prod variable'
+        tomcatDirectoryPath: '/opt/prod_tomcat/'
+        testMode: true
+        fileAge: 30
         dataSource:
-            dbCreate: none
+            dbCreate: create-drop
+            username: 'adminExample1'
+            password: 'adminExample1'
             url: jdbc:h2:./prodDb;LOCK_TIMEOUT=10000;DB_CLOSE_ON_EXIT=FALSE
             properties:
                 jmxEnabled: true

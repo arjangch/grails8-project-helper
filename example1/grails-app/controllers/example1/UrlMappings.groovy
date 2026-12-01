@@ -10,7 +10,10 @@ class UrlMappings {
             }
         }
 
-        "/"(view:"/index")
+//        "/"(view:"/index")
+        "/"(controller: "home", action: "index")
+        "/org"(view:"/index_org")
+        "/buildinfo"(view:"/buildinfo")
         "500"(view:'/error')
         "404"(view:'/notFound')
     }

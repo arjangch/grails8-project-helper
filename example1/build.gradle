@@ -63,6 +63,8 @@ dependencies {
     testImplementation "org.spockframework:spock-core"
     testImplementation "org.apache.grails:grails-testing-support-web"
 
+    developmentOnly "org.springframework.boot:spring-boot-h2console"
+
     // mysql 8
     // https://mvnrepository.com/artifact/mysql/mysql-connector-java
     implementation 'mysql:mysql-connector-java:8.0.33'
