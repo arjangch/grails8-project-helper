@@ -47,7 +47,7 @@ environments:
             username: 'adminExample1'
             password: 'adminExample1'
             url: jdbc:h2:mem:devDb;LOCK_TIMEOUT=10000;DB_CLOSE_ON_EXIT=FALSE
-    Staging:
+    staging:
         logging.level.com.arjang: DEBUG
         myEnvironmentVariables: 'This is Staging variable'
         tomcatDirectoryPath: '/opt/stage_tomcat/'

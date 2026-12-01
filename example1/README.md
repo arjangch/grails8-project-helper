@@ -166,25 +166,5 @@ environments:
 See [Example2](../example2/README.md) for DataSources
 
 ### Inject text file into GSP
-* Add following to UrlMappings.goovy
-```groovy
-"/buildinfo"(view: "/buildinfo")
-```
-* Add file buildinfo.gsp to /views/ directory
-* Add jquery-3.7.1.min.js to /assets/javascripts/
-* Add following to gsp page
-```html
-<asset:javascript src="jquery-3.7.1.min.js"/>
-```
-* Add a JS function in < header > to load the file
-```javascript
-    <script>
-        $(function () {
-            $("#buildinfocontent").load("buildinfo")
-        });
-    </script>
-```
-* Add < div > to include content of the file.
-```html
-<div id="buildinfocontent"></div>
-```
+See task tasks.register('generateBuildInfo') in [build.gradle](build.gradle). 
+It injects GIT file status into file [buildinfo.gsp](/grails-app/views/buildinfo.gsp)
