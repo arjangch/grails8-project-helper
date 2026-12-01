@@ -165,6 +165,11 @@ environments:
 ```
 See [Example2](../example2/README.md) for DataSources
 
-### Inject text file into GSP
+### Inject text into file
 See task tasks.register('generateBuildInfo') in [build.gradle](build.gradle). 
 It injects GIT file status into file [buildinfo.gsp](/grails-app/views/buildinfo.gsp)
+
+### Inject text file into GSP
+There are two ways of doing this. 
+- Read file in controller. See [HomeController](/grails-app/controllers/com/arjang/HomeController.groovy) then pass information into GSP. See [index.gsp](grails-app/views/index.gsp). 
+- Using JQuery in GSP file. See [index.gsp](grails-app/views/index.gsp).  
