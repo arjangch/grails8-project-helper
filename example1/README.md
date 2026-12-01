@@ -177,3 +177,5 @@ It injects GIT file status into file [buildinfo.gsp](/grails-app/views/buildinfo
 There are two ways of doing this. 
 - Read file in controller. See [HomeController](/grails-app/controllers/com/arjang/HomeController.groovy) then pass information into GSP. See [index.gsp](grails-app/views/index.gsp). 
 - Using JQuery in GSP file. See [index.gsp](grails-app/views/index.gsp).  
+
+# Bugs List

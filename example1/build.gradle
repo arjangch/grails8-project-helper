@@ -63,6 +63,7 @@ dependencies {
     testImplementation "org.spockframework:spock-core"
     testImplementation "org.apache.grails:grails-testing-support-web"
 
+    // add h2console
     developmentOnly "org.springframework.boot:spring-boot-h2console"
 
     // mysql 8
