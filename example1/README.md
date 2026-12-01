@@ -1,4 +1,8 @@
-# Grails 7.0.0-RC1 - Useful Notes
+# Grails 8.0.0 - Useful Notes
+
+### Start 
+- [new Index.gsp](http://localhost:8081/example1)
+- [original index.gsp](http://localhost:8081/example1/org)
 
 ### Command Lines
 Build war files
