@@ -114,9 +114,11 @@
                     <li>environmment = ${grails.util.Metadata.current.getProperties()}</li>
                     <li>---</li>
 
-                    <div id="build-info">Loading build info...</div>
+%{--                    Using javascript to output git status --}%
+                    <div id="build-info" style="white-space: pre-wrap;">Loading build info...</div>
 
-                    <div id="build-info2"> ${raw(buildInfo)}</div>
+%{--                    Using controller to output git Status --}%
+%{--                    <div id="build-info2" style="white-space: pre-wrap;"> ${raw(buildInfo)}</div>--}%
                 </ul>
             </div>
 
@@ -126,7 +128,7 @@
     </div>
 </div>
 
-dodo ------ ${message}
+
 
 </body>
 </html>
