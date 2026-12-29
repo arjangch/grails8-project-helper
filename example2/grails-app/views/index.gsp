@@ -84,7 +84,7 @@
                         <g:link controller="employee" action="usingTransaction">Using Transaction</g:link> (( Works ))
                     </li>
                     <li class="controller">
-                        <g:link controller="employee" action="createNewSession">Create New Session</g:link> (( Works but cannot add new Employee to second-DB ))
+                        <g:link controller="employee" action="createNewSession">Create New Session</g:link> (( Works but cannot add new Employee to second-DB ))  Fixed and closed - Domain in second DB fails functional test. See <a href="https://github.com/apache/grails-core/issues/14333">14333</a>
                     </li>
                     <li class="controller">
                         <g:link controller="employee" action="listWithNewSession">list With New Session</g:link> (( Works ))

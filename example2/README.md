@@ -1,4 +1,4 @@
-# Grails 7.0.0-RC1 - Data Source
+# [Grails 8.1.1](https://grails.apache.org/docs/8.1.1/index.html) - Data Source
 ## **H2**
 By default, there is an H2 database installed you can disable it. Comment out or change password in yml
 ```yaml
@@ -151,5 +151,5 @@ Usually Production DB needs other setting to manage high volume and high availab
         defaultTransactionIsolation: 2
 ```
 # Bugs List
-- Domain in second DB fails functional test https://github.com/grails/gorm-hibernate5/issues/954
+-
 - 
