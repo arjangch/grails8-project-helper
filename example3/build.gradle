@@ -13,14 +13,14 @@ buildscript {
 }
 
 version = "0.1"
-group = "example3"
+group = "com.arjang"
 
-apply plugin:"eclipse"
-apply plugin:"idea"
-apply plugin:"war"
-apply plugin:"org.apache.grails.gradle.grails-web"
-apply plugin:"cloud.wondrify.asset-pipeline"
-apply plugin:"org.apache.grails.gradle.grails-gsp"
+apply plugin: "eclipse"
+apply plugin: "idea"
+apply plugin: "war"
+apply plugin: "org.apache.grails.gradle.grails-web"
+apply plugin: "cloud.wondrify.asset-pipeline"
+apply plugin: "org.apache.grails.gradle.grails-gsp"
 
 repositories {
     mavenCentral()
@@ -61,14 +61,35 @@ dependencies {
     testImplementation "org.apache.grails:grails-testing-support-datamapping"
     testImplementation "org.spockframework:spock-core"
     testImplementation "org.apache.grails:grails-testing-support-web"
+
+    // add h2console
+    developmentOnly "org.springframework.boot:spring-boot-h2console"
+
+    // https://apache.github.io/grails-spring-security/7.0.x/guide/index.html
+    implementation 'org.apache.grails:grails-spring-security'
+    // TODO
+    // implementation 'org.apache.grails:grails-spring-security-ui'
+
+
+// TODO Upgrade to Grails 8
+// https://github.com/alvarosanchez/grails-spring-security-rest
+//https://grails-plugins.github.io/grails-spring-security-rest/3.0.1/docs/index.html
+//    implementation "org.grails.plugins:spring-security-rest:3.0.1"
+
+// TODO Upgrade to Grails 8
+// Jasypt is a java library which allows the developer to add basic encryption capabilities to
+// projects with minimum effort, and without the need of having deep knowledge on how cryptography works.
+// http://www.jasypt.org/
+// https://github.com/dtanner/grails-jasypt
+//    implementation "org.tros:jasypt-encryption:4.0.4"
+
 }
 
-compileJava.options.release = 17
+compileJava.options.release = 21
 
 tasks.withType(Test).configureEach {
     useJUnitPlatform()
 }
-
 
 
 assets {
